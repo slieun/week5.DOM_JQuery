@@ -1,0 +1,57 @@
+// 10-3. dom_correct.html(해결방법 1: script 태그 위치 옮기기)
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Object Model</title>
+</head>
+<body>
+    <h1>Process - 1</h1>
+    <h2>Process - 2</h2>
+    <script>
+        // h1 태그의 배경 색상을 변경합니다
+        document.querySelector("h1").style.backgroundColor = 'red';
+        // h2 태그의 글자 색상을 변경합니다
+        document.querySelector("h2").style.color = 'red';
+    </script>
+</body>
+</html>
+
+// 10-4.note_scriptFirst.html(NOTE script 태그 위치)
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Object Model</title>
+    <script src="jquery.js"></script>
+    <script src="jquery.masonry.js"></script>
+    <script src="jquery.rint.js"></script>
+    <script src="jquery.rint.graphics.js"></script>
+    <script src="jquery.rint.util.js"></script>
+    <script>
+        window.onload = function() {};
+    </script>
+</head>
+<body>
+    <h1>Header - 1</h1>
+    <h2>Header - 2</h2>
+</body>
+</html>
+
+// 10-5. dom_event.html(해결방법 2: 이벤트 활용하기)
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Object Model</title>
+    <script>
+        window.onload = function() {
+        // h1 태그의 배경 색상을 변경합니다
+        document.querySelector("h1").style.backgroundColor = 'red';
+        // h2 태그의 글자 색상을 변경합니다
+        document.querySelector("h2").style.color = 'red';
+        };
+    </script>
+</head>
+<body>
+    <h1>Process - 1</h1>
+    <h2>Process - 2</h2>
+</body>
+</html>
